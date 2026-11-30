@@ -1,0 +1,10 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local outputs from the tools
+results.json
+__pycache__/
+node_modules/
