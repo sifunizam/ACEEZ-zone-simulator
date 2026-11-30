@@ -2,7 +2,7 @@
 
 An interactive 3D web simulation of **ACEEZ (Airport Community Economic Empowerment Zones)**: an 18-month pilot that links Malaysia's airport investment programme to local jobs, SMEs and community income around an expanding airport.
 
-**Live site:** [aceez.netlify.app](https://aceez.netlify.app) · [sifunizam.github.io/aceez-zone-simulator](https://sifunizam.github.io/aceez-zone-simulator/)
+**Live site:** [aceez.netlify.app](https://aceez.netlify.app) · [sifunizam.github.io/ACEEZ-zone-simulator](https://sifunizam.github.io/ACEEZ-zone-simulator/)
 
 ![ACEEZ Zone Simulator live view at Month 12 of the Penang pilot](docs/screenshot-live.jpg)
 
@@ -45,8 +45,8 @@ The site is plain static files: no build step, no server code, no API keys.
 **On your own computer** (works offline after the first font load):
 
 ```bash
-git clone https://github.com/sifunizam/aceez-zone-simulator.git
-cd aceez-zone-simulator
+git clone https://github.com/sifunizam/ACEEZ-zone-simulator.git
+cd ACEEZ-zone-simulator
 python -m http.server 8000
 # then open http://localhost:8000
 ```
